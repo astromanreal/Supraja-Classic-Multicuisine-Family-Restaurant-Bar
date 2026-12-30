@@ -1,0 +1,6 @@
+{
+  "name": "Supraja Classic Multicuisine Family Restaurant & Bar",
+  "description": "A warm, modern five-page website for Supraja Classic Multicuisine Family Restaurant and Bar in Goa featuring a filterable menu, gallery, reviews, reservation form, light/dark mode, and satellite map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

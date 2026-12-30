@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supraja Classic – Multicuisine Family Restaurant & Bar, Goa</title>
+    <meta
+      name="description"
+      content="Dine at Supraja Classic Multicuisine Family Restaurant and Bar in Goa. Explore coastal seafood, tandoor, biryanis, craft lounge beverages, gallery, and table reservations."
+    />
+    <meta name="geo.region" content="IN-GA" />
+    <meta name="geo.placename" content="Goa, India" />
+    <meta name="geo.position" content="15.3720958;73.8920488" />
+    <meta name="ICBM" content="15.3720958, 73.8920488" />
+    <meta property="og:title" content="Supraja Classic – Multicuisine Family Restaurant & Bar, Goa" />
+    <meta
+      property="og:description"
+      content="Warm family dining and lounge hospitality in Goa. View our multicuisine menu in ₹, photo gallery, guest reviews, directions, and table reservation form."
+    />
+    <meta property="og:type" content="restaurant.restaurant" />
+    <meta property="og:site_name" content="Supraja Classic" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Supraja Classic – Multicuisine Family Restaurant & Bar, Goa" />
+    <meta
+      name="twitter:description"
+      content="Multicuisine family restaurant and lounge bar in Goa. Reserve your table, browse our menu, and find us on satellite maps."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('supraja-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Supraja Classic Multicuisine Family Restaurant and Bar",
+        "servesCuisine": ["Multicuisine", "Goan", "North Indian", "Tandoor", "Seafood", "Chinese"],
+        "priceRange": "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "[Street Address Placeholder]",
+          "addressLocality": "Goa",
+          "addressRegion": "GA",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 15.3720958,
+          "longitude": 73.8920488
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=15.3720958,73.8920488"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
